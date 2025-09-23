@@ -1,4 +1,5 @@
 In this lab we determined the 2 versions exposed by cupcake using "nmap -sV 10.0.5.23". the -sV extension shows the specific version of ports 22 and 80, which are ssh and apache. 
+<img width="1116" height="326" alt="Screenshot 2025-09-22 144551" src="https://github.com/user-attachments/assets/7a477d9a-c006-42fb-9619-aee2a6af8557" />
 
 For the nmaptocsv part, we had to download *pipx* to run **pipx install nmaptocsv** because it wouldn't download otherwise. I then ran the command **sudo nmap 10.0.5.23 -sV -F -sT > top100.txt** to go through the first 100 open ports of 10.0.5.23 and store them in a textfile, with the versions, services, and protocols of each port.
 <img width="587" height="54" alt="Screenshot 2025-09-22 151445" src="https://github.com/user-attachments/assets/c8c42ff3-fcbe-4a10-9e8d-76cf9effcb0a" />
