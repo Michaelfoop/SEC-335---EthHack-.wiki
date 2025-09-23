@@ -25,7 +25,7 @@ In a different command line, I SSH'd into cupcake with the login and password I 
 
 This lab taught me a lot about how to hack into a server using a brute force method. It also taught me a bunch of other commands like **hydra** and also introduced my to **rockyou.txt**. It was good experience figuring out how to not only get into a system, but also creating my own privileged user on said system in order to find a file
 
-****
+***
 
 |NMAP||
 |-|-|
