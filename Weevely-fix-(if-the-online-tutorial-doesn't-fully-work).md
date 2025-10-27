@@ -18,9 +18,19 @@ For this one, if you dont know what ur user and group are, use command **id** an
 
 <img width="1057" height="348" alt="image" src="https://github.com/user-attachments/assets/1dfd26bb-c8c3-4298-bea3-6629d8a95153" />
 
-this one didn't work because of **externally-managed-environment** or whatever so I used a different set of commands instead: <br>
+this one didn't work because of **externally-managed-environment** or whatever so I used a different command instead: <br>
 
 *sudo chown -R chown champuser:champuser /opt/weevely/.venv* <br>
 (don't forget the -R)<br>
 <br>
 *sudo /opt/weevely/.venv/bin/pip install mako pyyaml PySocks python-dateutil telnetlib3 setuptools prettytable*
+
+****
+
+<img width="1110" height="447" alt="image" src="https://github.com/user-attachments/assets/6b790f86-0571-4402-baca-527f8a252293" />
+
+This one didn't work because of denied permissions or whatever so I popped this command below before doing the echo one:
+
+*sudo chown -R chown champuser:champuser /opt/weevely/.venv* <br>
+(don't forget the -R)<br>
+<br>
