@@ -21,6 +21,6 @@ For this one, if you dont know what ur user and group are, use command **id** an
 this one didn't work because of **externally-managed-environment** or whatever so I used a different set of commands instead: <br>
 
 *sudo chown -R chown champuser:champuser /opt/weevely/.venv* <br>
-(don't forget the -R)
+(don't forget the -R)<br>
 <br>
 *sudo /opt/weevely/.venv/bin/pip install mako pyyaml PySocks python-dateutil telnetlib3 setuptools prettytable*
