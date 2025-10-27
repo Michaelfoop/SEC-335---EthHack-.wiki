@@ -16,6 +16,10 @@ For this one, if you dont know what ur user and group are, use command **id** an
 
 ****
 
+and then it worked yay
+
+****
+
 <img width="1057" height="348" alt="image" src="https://github.com/user-attachments/assets/1dfd26bb-c8c3-4298-bea3-6629d8a95153" />
 
 this one didn't work because of **externally-managed-environment** or whatever so I used a different command instead: <br>
